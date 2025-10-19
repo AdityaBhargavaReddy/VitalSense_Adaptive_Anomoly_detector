@@ -6,4 +6,4 @@ torch
 torchvision
 streamlit
 paho-mqtt
-learn2learn
+# learn2learn  # optional; install manually if you need meta-training (may require system build deps)
