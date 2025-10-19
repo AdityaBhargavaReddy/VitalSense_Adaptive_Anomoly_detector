@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+torchvision
+streamlit
+paho-mqtt
+learn2learn
